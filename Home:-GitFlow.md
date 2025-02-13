@@ -8,6 +8,14 @@ GitFlow es una estrategia de branching que organiza el desarrollo en diferentes 
 - `release/*`: Para preparar nuevas versiones.
 - `hotfix/*`: Para corregir errores críticos en producción.
 
+Si un equipo está desarrollando una aplicación en la nube, **GitFlow** permite:  
+- Trabajar en nuevas características en ramas `feature/*` sin afectar `develop`.  
+- Preparar lanzamientos en `release/*` antes de desplegarlos.  
+- Corregir errores urgentes con `hotfix/*` sin interrumpir el flujo de desarrollo.  
+
+Además, con herramientas como **Jenkins, GitHub Actions o GitLab CI/CD**, se pueden configurar despliegues automáticos basados en las ramas (`release` para staging, `main` para producción).  
+
+
 Más información: [GitFlow](https://www.atlassian.com/es/git/tutorials/comparing-workflows/gitflow-workflow)
 
 ## Comando: git merge
